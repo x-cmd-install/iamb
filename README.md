@@ -38,7 +38,7 @@ Total: **29,918** lines of code across **100** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,343 · **Forks**: 131 · **Open issues**: 410 · **Contributors**: 78
+- **Stars**: 1,344 · **Forks**: 131 · **Open issues**: 410 · **Contributors**: 78
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **29,918** lines of code across **100** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 14 | 7 | 1 | 3 | 16 |
-| last60d | 2026-10-03 | 2 | 68 | 11 | 8 | 12 | 64 |
-| 90d | 2026-09-03 | 3 | 146 | 15 | 20 | 21 | 152 |
-| last180d | 2026-06-05 | 3 | 184 | 16 | 26 | 24 | 219 |
-| 360d | 2025-12-07 | 4 | 209 | 17 | 47 | 34 | 225 |
-| last720d | 2024-12-12 | 4 | 286 | 19 | 98 | 59 | 298 |
+| 30d | 2026-11-04 | 0 | 14 | 7 | 1 | 3 | 0 |
+| last60d | 2026-10-05 | 2 | 63 | 11 | 8 | 11 | 0 |
+| 90d | 2026-09-05 | 3 | 139 | 15 | 20 | 20 | 0 |
+| last180d | 2026-06-07 | 3 | 184 | 16 | 25 | 23 | 0 |
+| 360d | 2025-12-09 | 4 | 209 | 17 | 47 | 34 | 0 |
+| last720d | 2024-12-14 | 4 | 286 | 19 | 98 | 59 | 298 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for iamb lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:30:22Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:55:18Z._
