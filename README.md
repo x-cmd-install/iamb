@@ -14,11 +14,11 @@ x install iamb
 
 ## Code insight
 
-Total: **29,918** lines of code across **100** files in the top 5 languages.
+Total: **29,928** lines of code across **100** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 26,327 | 670 | 4,315 | 31 |
+| Rust | 26,337 | 669 | 4,314 | 31 |
 | Toml | 3,355 | 1,814 | 551 | 66 |
 | Svg | 126 | 1 | 1 | 1 |
 | Nix | 60 | 68 | 12 | 1 |
@@ -33,7 +33,7 @@ Total: **29,918** lines of code across **100** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.13.1` (2026-10-21)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-05
 - **Assets in release**: 9
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **29,918** lines of code across **100** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 407 · **Open PRs**: 19 · **Closed issues**: 308 · **Open issues**: 102 · **Commits**: 490
+- **Releases**: 8 · **Merged PRs**: 408 · **Open PRs**: 18 · **Closed issues**: 308 · **Open issues**: 102 · **Commits**: 491
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 14 | 7 | 1 | 2 | 16 |
-| last60d | 2026-10-06 | 2 | 61 | 11 | 7 | 11 | 64 |
-| 90d | 2026-09-06 | 3 | 138 | 15 | 19 | 20 | 152 |
-| last180d | 2026-06-08 | 3 | 184 | 16 | 25 | 23 | 219 |
-| 360d | 2025-12-10 | 4 | 209 | 17 | 46 | 34 | 225 |
-| last720d | 2024-12-15 | 4 | 286 | 19 | 98 | 59 | 298 |
+| 30d | 2026-11-06 | 0 | 15 | 6 | 0 | 2 | 13 |
+| last60d | 2026-10-07 | 2 | 58 | 9 | 7 | 10 | 47 |
+| 90d | 2026-09-07 | 3 | 139 | 14 | 19 | 20 | 136 |
+| last180d | 2026-06-09 | 3 | 185 | 15 | 25 | 23 | 220 |
+| 360d | 2025-12-11 | 4 | 210 | 16 | 46 | 34 | 226 |
+| last720d | 2024-12-16 | 4 | 287 | 18 | 98 | 59 | 299 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for iamb lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:26:43Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:14:35Z._
