@@ -1,88 +1,72 @@
-- repo: liguros_develop
-  srcname: net-im/iamb
-  visiblename: net-im/iamb
-  version: 0.0.10
-  origversion: null
-  status: legacy
-  summary: A Matrix chat client that uses Vim keybindings
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: iamb
+  binname: iamb
+  visiblename: iamb
+  version: 0.13.1
+  origversion: 0.13.1_1
+  status: newest
+  summary: Matrix client for Vim addicts
   maintainers:
-    - freijon@kagimail.com
+    - bnyro@tutanota.com
   licenses:
     - Apache-2.0
-    - BSD-2
-    - BSD
-    - Boost-1.0
-    - CC0-1.0
-    - ISC
-    - MIT
-    - MPL-2.0
-    - Unicode-DFS-2016
-    - ZLIB
-  categories:
-    - net-im
-- repo: liguros_stable
-  srcname: net-im/iamb
-  visiblename: net-im/iamb
-  version: 0.0.8
-  origversion: null
-  status: legacy
-  summary: A Matrix chat client that uses Vim keybindings
+- repo: aur
+  srcname: iamb-bin
+  binname: iamb-bin
+  visiblename: iamb-bin
+  version: 0.13.1
+  origversion: 0.13.1-2
+  status: newest
+  summary: A Matrix client for Vim addicts
   maintainers:
-    - freijon@pm.me
+    - loacker@aur
   licenses:
     - Apache-2.0
-    - BSD-2
-    - BSD
-    - Boost-1.0
-    - ISC
-    - MIT
-    - MPL-2.0
-    - Unicode-DFS-2016
-    - ZLIB
-  categories:
-    - net-im
-- repo: liguros_stable
-  srcname: net-im/iamb
-  visiblename: net-im/iamb
-  version: 0.0.10
-  origversion: null
-  status: outdated
-  summary: A Matrix chat client that uses Vim keybindings
+- repo: aur
+  srcname: iamb-git
+  binname: iamb-git
+  visiblename: iamb-git
+  version: r271.b10c985
+  origversion: r271.b10c985-1
+  status: rolling
+  summary: A Matrix client for Vim addicts
   maintainers:
-    - freijon@pm.me
+    - jahway603@aur
   licenses:
     - Apache-2.0
-    - BSD-2
-    - BSD
-    - Boost-1.0
-    - CC0-1.0
-    - ISC
-    - MIT
-    - MPL-2.0
-    - Unicode-DFS-2016
-    - ZLIB
-  categories:
-    - net-im
-- repo: liguros_stable
-  srcname: net-im/iamb
-  visiblename: net-im/iamb
-  version: 0.0.9
-  origversion: null
-  status: legacy
-  summary: A Matrix chat client that uses Vim keybindings
-  maintainers:
-    - freijon@pm.me
+- repo: chimera
+  subrepo: user
+  srcname: iamb
+  binname: iamb
+  visiblename: iamb
+  version: 0.13.1
+  origversion: 0.13.1-r0
+  status: newest
+  summary: TUI Matrix client with Vi-like controls
   licenses:
     - Apache-2.0
-    - BSD-2
-    - BSD
-    - Boost-1.0
-    - CC0-1.0
-    - ISC
-    - MIT
-    - MPL-2.0
-    - Unicode-DFS-2016
-    - ZLIB
+- repo: chimera
+  subrepo: user
+  srcname: iamb
+  binname: iamb-man
+  visiblename: iamb-man
+  version: 0.13.1
+  origversion: 0.13.1-r0
+  status: newest
+  summary: TUI Matrix client with Vi-like controls (manual pages)
+  licenses:
+    - Apache-2.0
+- repo: freebsd
+  srcname: net-im/iamb
+  binname: iamb
+  visiblename: net-im/iamb
+  version: 0.13.1
+  origversion: null
+  status: newest
+  summary: Matrix client for Vim addicts
+  maintainers:
+    - ashish@freebsd.org
   categories:
     - net-im
 - repo: alpine_3_19
@@ -122,17 +106,6 @@
   summary: Rust Matrix chat client with Vim keybindings
   maintainers:
     - cielesti@protonmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_05
-  srcname: iamb
-  visiblename: iamb
-  version: 0.0.9
-  origversion: null
-  status: outdated
-  summary: A Matrix client for Vim addicts
-  maintainers:
-    - mail@meain.io
   licenses:
     - Apache-2.0
 - repo: alpine_3_20
@@ -247,6 +220,32 @@
   version: 0.0.11
   origversion: 0.0.11-r1
   status: outdated
+  summary: Rust Matrix chat client with Vim keybindings (documentation)
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: iamb
+  binname: iamb
+  visiblename: iamb
+  version: 0.13.1
+  origversion: 0.13.1-r0
+  status: newest
+  summary: Rust Matrix chat client with Vim keybindings
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: iamb
+  binname: iamb-doc
+  visiblename: iamb-doc
+  version: 0.13.1
+  origversion: 0.13.1-r0
+  status: newest
   summary: Rust Matrix chat client with Vim keybindings (documentation)
   maintainers:
     - huajingyun@loongson.cn
@@ -290,42 +289,6 @@
     - orhun@aur
   licenses:
     - Apache-2.0
-- repo: aur
-  srcname: iamb-bin
-  binname: iamb-bin
-  visiblename: iamb-bin
-  version: 0.13.1
-  origversion: 0.13.1-2
-  status: newest
-  summary: A Matrix client for Vim addicts
-  maintainers:
-    - loacker@aur
-  licenses:
-    - Apache-2.0
-- repo: aur
-  srcname: iamb-git
-  binname: iamb-git
-  visiblename: iamb-git
-  version: r271.b10c985
-  origversion: r271.b10c985-1
-  status: rolling
-  summary: A Matrix client for Vim addicts
-  maintainers:
-    - jahway603@aur
-  licenses:
-    - Apache-2.0
-- repo: freebsd
-  srcname: net-im/iamb
-  binname: iamb
-  visiblename: net-im/iamb
-  version: 0.13.1
-  origversion: null
-  status: newest
-  summary: Matrix client for Vim addicts
-  maintainers:
-    - ashish@freebsd.org
-  categories:
-    - net-im
 - repo: gentoo_ovl_guru
   srcname: net-im/iamb
   visiblename: net-im/iamb
@@ -403,6 +366,93 @@
   origversion: null
   status: newest
   summary: Matrix client for Vim addicts
+- repo: liguros_stable
+  srcname: net-im/iamb
+  visiblename: net-im/iamb
+  version: 0.0.8
+  origversion: null
+  status: legacy
+  summary: A Matrix chat client that uses Vim keybindings
+  maintainers:
+    - freijon@pm.me
+  licenses:
+    - Apache-2.0
+    - BSD-2
+    - BSD
+    - Boost-1.0
+    - ISC
+    - MIT
+    - MPL-2.0
+    - Unicode-DFS-2016
+    - ZLIB
+  categories:
+    - net-im
+- repo: liguros_stable
+  srcname: net-im/iamb
+  visiblename: net-im/iamb
+  version: 0.0.10
+  origversion: null
+  status: outdated
+  summary: A Matrix chat client that uses Vim keybindings
+  maintainers:
+    - freijon@pm.me
+  licenses:
+    - Apache-2.0
+    - BSD-2
+    - BSD
+    - Boost-1.0
+    - CC0-1.0
+    - ISC
+    - MIT
+    - MPL-2.0
+    - Unicode-DFS-2016
+    - ZLIB
+  categories:
+    - net-im
+- repo: liguros_stable
+  srcname: net-im/iamb
+  visiblename: net-im/iamb
+  version: 0.0.9
+  origversion: null
+  status: legacy
+  summary: A Matrix chat client that uses Vim keybindings
+  maintainers:
+    - freijon@pm.me
+  licenses:
+    - Apache-2.0
+    - BSD-2
+    - BSD
+    - Boost-1.0
+    - CC0-1.0
+    - ISC
+    - MIT
+    - MPL-2.0
+    - Unicode-DFS-2016
+    - ZLIB
+  categories:
+    - net-im
+- repo: liguros_develop
+  srcname: net-im/iamb
+  visiblename: net-im/iamb
+  version: 0.0.10
+  origversion: null
+  status: legacy
+  summary: A Matrix chat client that uses Vim keybindings
+  maintainers:
+    - freijon@kagimail.com
+  licenses:
+    - Apache-2.0
+    - BSD-2
+    - BSD
+    - Boost-1.0
+    - CC0-1.0
+    - ISC
+    - MIT
+    - MPL-2.0
+    - Unicode-DFS-2016
+    - ZLIB
+  categories:
+    - net-im
 - repo: liguros_develop
   srcname: net-im/iamb
   visiblename: net-im/iamb
@@ -451,6 +501,17 @@
     - ZLIB
   categories:
     - net-im
+- repo: nix_stable_24_05
+  srcname: iamb
+  visiblename: iamb
+  version: 0.0.9
+  origversion: null
+  status: outdated
+  summary: A Matrix client for Vim addicts
+  maintainers:
+    - mail@meain.io
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_24_11
   srcname: iamb
   visiblename: iamb
@@ -490,6 +551,17 @@
   version: 0.0.11
   origversion: null
   status: outdated
+  summary: Matrix client for Vim addicts
+  maintainers:
+    - mail@meain.io
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: iamb
+  visiblename: iamb
+  version: 0.13.1
+  origversion: null
+  status: newest
   summary: Matrix client for Vim addicts
   maintainers:
     - mail@meain.io
@@ -580,16 +652,3 @@
   summary: A terminal-based client for Matrix for the Vim addict
   maintainers:
     - termux-user-repository@github
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: iamb
-  binname: iamb
-  visiblename: iamb
-  version: 0.13.1
-  origversion: 0.13.1_1
-  status: newest
-  summary: Matrix client for Vim addicts
-  maintainers:
-    - bnyro@tutanota.com
-  licenses:
-    - Apache-2.0
