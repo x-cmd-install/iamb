@@ -38,7 +38,7 @@ Total: **29,928** lines of code across **100** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,344 · **Forks**: 131 · **Open issues**: 410 · **Contributors**: 78
+- **Stars**: 1,343 · **Forks**: 131 · **Open issues**: 410 · **Contributors**: 78
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **29,928** lines of code across **100** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 15 | 6 | 0 | 2 | 13 |
-| last60d | 2026-10-07 | 2 | 58 | 9 | 7 | 10 | 47 |
-| 90d | 2026-09-07 | 3 | 139 | 14 | 19 | 20 | 136 |
-| last180d | 2026-06-09 | 3 | 185 | 15 | 25 | 23 | 220 |
-| 360d | 2025-12-11 | 4 | 210 | 16 | 46 | 34 | 226 |
-| last720d | 2024-12-16 | 4 | 287 | 18 | 98 | 59 | 299 |
+| 30d | 2026-11-08 | 0 | 15 | 6 | 0 | 2 | 13 |
+| last60d | 2026-10-09 | 2 | 53 | 9 | 6 | 9 | 47 |
+| 90d | 2026-09-09 | 3 | 138 | 14 | 19 | 20 | 136 |
+| last180d | 2026-06-11 | 3 | 185 | 15 | 25 | 23 | 220 |
+| 360d | 2025-12-13 | 4 | 210 | 16 | 46 | 34 | 226 |
+| last720d | 2024-12-18 | 4 | 287 | 18 | 97 | 59 | 299 |
 
 ## Release assets
 
@@ -69,6 +69,18 @@ Total: **29,928** lines of code across **100** files in the top 5 languages.
 | [iamb_0.13.1-1_amd64.deb](https://github.com/ulyssa/iamb/releases/download/v0.13.1/iamb_0.13.1-1_amd64.deb) | 20.0 MiB | `runtime/deb/amd64` |
 | [iamb_0.13.1-1_arm64.deb](https://github.com/ulyssa/iamb/releases/download/v0.13.1/iamb_0.13.1-1_arm64.deb) | 17.4 MiB | `runtime/deb/arm64` |
 
+## Distribution status
+
+Reported by **46** distros on [repology.org](https://repology.org/project/iamb). **18** are ✅ on the latest upstream release, **21** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.13.1` | ✅ latest |
+| Nix unstable | `0.13.1` | ✅ latest |
+| Void | `0.13.1` | ✅ latest |
+| Alpine edge | `0.13.1` | ✅ latest |
+| openSUSE Tumbleweed | `0.0.10` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for iamb lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `iamb` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -78,4 +90,4 @@ Install metadata for iamb lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:14:35Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T10:47:12Z._
