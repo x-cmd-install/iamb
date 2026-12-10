@@ -38,22 +38,22 @@ x install iamb
 
 ## 流行度
 
-- **Star**: 1,342 · **Fork**: 132 · **开放 issue**: 410 · **贡献者**: 78
+- **Star**: 1,343 · **Fork**: 133 · **开放 issue**: 410 · **贡献者**: 78
 
 ## 累计统计
 
-- **发布数**: 8 · **已合并 PR**: 408 · **开放 PR**: 18 · **已关闭 issue**: 308 · **开放 issue**: 102 · **提交数**: 491
+- **发布数**: 8 · **已合并 PR**: 408 · **开放 PR**: 19 · **已关闭 issue**: 308 · **开放 issue**: 102 · **提交数**: 491
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 15 | 6 | 0 | 2 | 13 |
-| last60d | 2026-10-10 | 2 | 52 | 9 | 6 | 8 | 47 |
-| 90d | 2026-09-10 | 3 | 138 | 14 | 18 | 20 | 136 |
-| last180d | 2026-06-12 | 3 | 184 | 15 | 25 | 22 | 220 |
-| 360d | 2025-12-14 | 4 | 210 | 16 | 46 | 34 | 226 |
-| last720d | 2024-12-19 | 4 | 287 | 18 | 97 | 58 | 299 |
+| 30d | 2026-11-10 | 0 | 15 | 7 | 0 | 2 | 13 |
+| last60d | 2026-10-11 | 2 | 49 | 9 | 5 | 8 | 47 |
+| 90d | 2026-09-11 | 3 | 137 | 15 | 18 | 20 | 136 |
+| last180d | 2026-06-13 | 3 | 184 | 16 | 25 | 22 | 220 |
+| 360d | 2025-12-15 | 4 | 210 | 17 | 45 | 34 | 226 |
+| last720d | 2024-12-20 | 4 | 287 | 19 | 97 | 58 | 299 |
 
 ## Release 资产
 
@@ -69,18 +69,6 @@ x install iamb
 | [iamb_0.13.1-1_amd64.deb](https://github.com/ulyssa/iamb/releases/download/v0.13.1/iamb_0.13.1-1_amd64.deb) | 20.0 MiB | `runtime/deb/amd64` |
 | [iamb_0.13.1-1_arm64.deb](https://github.com/ulyssa/iamb/releases/download/v0.13.1/iamb_0.13.1-1_arm64.deb) | 17.4 MiB | `runtime/deb/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/iamb) 上共有 **46** 个发行版报告此项目。**18** 个 ✅ 已是最新上游版本，**21** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.13.1` | ✅ latest |
-| Nix unstable | `0.13.1` | ✅ latest |
-| Void | `0.13.1` | ✅ latest |
-| Alpine edge | `0.13.1` | ✅ latest |
-| openSUSE Tumbleweed | `0.0.10` | ⚠️ outdated |
-
 ## 改进这些数据
 
 iamb 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `iamb` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -90,4 +78,4 @@ iamb 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T11:02:37Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T16:44:10Z._
