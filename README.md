@@ -48,12 +48,12 @@ Total: **29,928** lines of code across **100** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 10 | 6 | 0 | 2 | 8 |
-| last60d | 2026-10-14 | 2 | 44 | 9 | 5 | 9 | 39 |
-| 90d | 2026-09-14 | 3 | 126 | 14 | 16 | 21 | 109 |
-| last180d | 2026-06-16 | 3 | 184 | 16 | 24 | 23 | 220 |
-| 360d | 2025-12-18 | 4 | 210 | 17 | 44 | 35 | 226 |
-| last720d | 2024-12-23 | 4 | 287 | 19 | 97 | 59 | 299 |
+| 30d | 2026-11-14 | 0 | 10 | 6 | 0 | 2 | 8 |
+| last60d | 2026-10-15 | 2 | 43 | 9 | 5 | 9 | 39 |
+| 90d | 2026-09-15 | 3 | 122 | 14 | 16 | 19 | 109 |
+| last180d | 2026-06-17 | 3 | 184 | 16 | 24 | 23 | 220 |
+| 360d | 2025-12-19 | 4 | 210 | 17 | 44 | 35 | 226 |
+| last720d | 2024-12-24 | 4 | 287 | 19 | 97 | 59 | 299 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for iamb lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:09:42Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:51:08Z._
