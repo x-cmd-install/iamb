@@ -38,22 +38,22 @@ Total: **29,976** lines of code across **100** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,346 · **Forks**: 132 · **Open issues**: 411 · **Contributors**: 78
+- **Stars**: 1,346 · **Forks**: 133 · **Open issues**: 411 · **Contributors**: 78
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 411 · **Open PRs**: 18 · **Closed issues**: 309 · **Open issues**: 102 · **Commits**: 494
+- **Releases**: 8 · **Merged PRs**: 411 · **Open PRs**: 19 · **Closed issues**: 309 · **Open issues**: 102 · **Commits**: 494
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 5 | 3 | 0 | 1 | 6 |
-| last60d | 2026-10-22 | 0 | 31 | 9 | 4 | 7 | 28 |
-| 90d | 2026-09-22 | 2 | 100 | 12 | 13 | 15 | 89 |
-| last180d | 2026-06-24 | 3 | 186 | 15 | 24 | 23 | 223 |
-| 360d | 2025-12-26 | 4 | 213 | 16 | 44 | 34 | 229 |
-| last720d | 2024-12-31 | 4 | 290 | 18 | 97 | 59 | 302 |
+| 30d | 2026-11-22 | 0 | 4 | 4 | 0 | 1 | 6 |
+| last60d | 2026-10-23 | 0 | 29 | 10 | 3 | 6 | 28 |
+| 90d | 2026-09-23 | 2 | 98 | 13 | 13 | 15 | 89 |
+| last180d | 2026-06-25 | 3 | 186 | 16 | 24 | 23 | 223 |
+| 360d | 2025-12-27 | 4 | 213 | 17 | 44 | 34 | 229 |
+| last720d | 2025-01-01 | 4 | 290 | 19 | 97 | 59 | 302 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for iamb lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:14:54Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:32:14Z._
